@@ -110,6 +110,31 @@ const projects: Project[] = [
     image: "/royal-grand-hotel.jpg",
     accent: "#f59e0b",
   },
+  {
+    id: "deepvision",
+    name: "DeepVision AI — Computer Vision & Deepfake Detection",
+    category: "AI & Computer Vision · Full-Stack Platform",
+    short: "Production-ready AI computer vision platform for real-time face detection, ByteTrack multi-face tracking, 3D head pose, and facial quality analytics.",
+    full: "A production-ready AI computer vision and deepfake detection platform (DeepFaceGuard / DeepVision AI) combining a FastAPI computer vision server, YuNet ONNX face detection, ByteTrack multi-object tracking, 3D Euler head pose estimation, optical quality analytics, and a modern React/Next.js web interface.",
+    problem: "Detecting deepfakes and analyzing facial quality across photos and multi-person videos requires accurate multi-face localization, temporal tracking, and explainable visual diagnostics.",
+    solution: "Built a 9-stage computer vision pipeline using FastAPI, YuNet ONNX weights, ByteTrack Kalman filtering, and multi-signal analysis (frequency FFT, Laplacian blur, color consistency, compression, and EfficientNet-B7 features) with annotated MP4 video rendering and REST APIs.",
+    features: [
+      "Real-time image face detection via YuNet ONNX",
+      "ByteTrack multi-face video tracking with Kalman filtering",
+      "5-point facial landmarks & 3D head pose (Yaw, Pitch, Roll)",
+      "Optical quality analytics (blur, luminance, contrast)",
+      "Multi-signal deepfake analysis & GradCAM explainability",
+      "Annotated MP4 video rendering with HUD telemetry",
+      "JWT authentication & detection history",
+      "FastAPI REST API & Swagger documentation",
+    ],
+    tech: ["Python", "FastAPI", "ONNX", "YuNet", "ByteTrack", "EfficientNet-B7", "React", "TypeScript", "Next.js", "Docker"],
+    contrib: ["9-stage CV pipeline", "FastAPI backend & REST APIs", "ByteTrack video tracking", "3D head pose & quality analytics", "Frontend AI workspace", "Docker deployment"],
+    github: "https://github.com/AvnishTripathi/deepvision-ai",
+    live: "https://deepvision-ai-8pmo.onrender.com",
+    image: "/deepvision-logo.png",
+    accent: "#06b6d4",
+  },
 ];
 
 export default function Projects() {
