@@ -136,7 +136,7 @@ export default function Experience() {
                 }}
               >
                 <Calendar size={13} color="var(--accent)" />
-                Starting 01 June 2025
+                Starting 01 June 2026
               </div>
               <div style={{ fontSize: 13, color: "var(--text-sub)" }}>
                 Backend Development
