@@ -17,7 +17,6 @@ const roles = ["AI Engineer", "Full Stack Developer", "Machine Learning Speciali
 const stats = [
   { value: "3+", label: "Projects Built" },
   { value: "Top 20", label: "UNLEASH LLM Finalist" },
-  { value: "7.34", label: "CGPA" },
   { value: "2027", label: "Graduating" },
 ];
 
@@ -282,7 +281,7 @@ export default function Hero() {
           .hero-photo-col { display: flex !important; margin-top: 10px; }
         }
         @media (min-width: 640px) {
-          .stats-grid { grid-template-columns: repeat(4, 1fr) !important; }
+          .stats-grid { grid-template-columns: repeat(3, 1fr) !important; }
         }
       `}</style>
     </section>

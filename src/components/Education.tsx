@@ -9,7 +9,7 @@ const items = [
     title: "B.Tech — Computer Science and Engineering",
     school: "DRK College of Engineering and Technology",
     loc: "Bowrampet, Hyderabad",
-    detail: "JNTUH Affiliated · CGPA: 7.34",
+    detail: "JNTUH Affiliated",
     accent: "var(--accent)",
   },
   {

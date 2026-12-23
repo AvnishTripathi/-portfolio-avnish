@@ -20,7 +20,6 @@ const info = [
   { label: "Degree",     value: "B.Tech — Computer Science & Engineering" },
   { label: "College",    value: "DRK College of Engineering & Technology" },
   { label: "University", value: "JNTUH Affiliated" },
-  { label: "CGPA",       value: "7.34" },
   { label: "Location",   value: "Hyderabad, Telangana, India" },
   { label: "Target Role",value: "AI Engineer / Full Stack Developer" },
 ];
