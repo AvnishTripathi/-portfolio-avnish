@@ -135,6 +135,30 @@ const projects: Project[] = [
     image: "/deepvision-logo.png",
     accent: "#06b6d4",
   },
+  {
+    id: "scamsathi",
+    name: "ScamSathi AI — Explainable Multilingual Scam Detection",
+    category: "AI & Cloud · Digital Safety Platform",
+    short: "Explainable multilingual (English, Hindi, Telugu) AI scam detector for messages, PDFs, URLs & voice calls with evidence PDFs, family alerts & browser extension.",
+    full: "A full-stack, explainable, multilingual (English, Hindi & Telugu) digital-safety web application and Chrome/Edge extension built with Flask and powered by Amazon Bedrock, Amazon Textract, Amazon DynamoDB, Amazon S3, Amazon SNS, Amazon CloudWatch, and AWS Elastic Beanstalk.",
+    problem: "Users face sophisticated digital scams across messages, fake job/UPI offers, PDFs, URLs, and voice calls without accessible multilingual explanations or actionable evidence reports.",
+    solution: "Built a Flask-based AI platform using Amazon Bedrock Converse (Nova Lite) and Amazon Textract with URL safety checks, voice transcript analysis, downloadable PDF evidence reports, Trusted Family Alerts via SNS, and a Manifest V3 browser extension.",
+    features: [
+      "Multilingual AI analysis in English, Hindi & Telugu",
+      "Screenshot, PDF & certificate scanner (Bedrock Multimodal & Textract)",
+      "URL safety checker & fake job / UPI scam detectors",
+      "Voice scam analysis & Cyber Awareness Trainer",
+      "Downloadable PDF evidence report generator & 1930 reporting guide",
+      "Trusted Family Alerts via Amazon SNS, WhatsApp & Email",
+      "Scam Intelligence Dashboard & user analysis history",
+      "Chrome / Edge Manifest V3 browser extension",
+    ],
+    tech: ["Python", "Flask", "Amazon Bedrock", "Amazon Textract", "DynamoDB", "Amazon S3", "Amazon SNS", "CloudWatch", "AWS Elastic Beanstalk", "CloudFormation"],
+    contrib: ["Full-stack Flask architecture", "AWS Bedrock & Textract integration", "DynamoDB, S3 & SNS workflows", "PDF evidence & URL/voice scanners", "Security & CloudWatch monitoring", "Chrome/Edge browser extension", "27-test automated suite"],
+    github: "https://github.com/AvnishTripathi/ScamSathi-AI",
+    live: "https://scamsathi-ai-f812.onrender.com/",
+    accent: "#10b981",
+  },
 ];
 
 export default function Projects() {
