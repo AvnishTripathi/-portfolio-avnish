@@ -157,6 +157,7 @@ const projects: Project[] = [
     contrib: ["Full-stack Flask architecture", "AWS Bedrock & Textract integration", "DynamoDB, S3 & SNS workflows", "PDF evidence & URL/voice scanners", "Security & CloudWatch monitoring", "Chrome/Edge browser extension", "27-test automated suite"],
     github: "https://github.com/AvnishTripathi/ScamSathi-AI",
     live: "https://scamsathi-ai-f812.onrender.com/",
+    image: "/scamsathi-logo.jpg",
     accent: "#10b981",
   },
 ];
